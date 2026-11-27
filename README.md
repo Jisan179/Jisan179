@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Jisan 👋
 
-<!--
-**Jisan179/Jisan179** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Full-Stack Developer | CSE Undergraduate | Undergraduate Researcher**
 
-Here are some ideas to get you started:
+I'm a final-semester Computer Science and Engineering student at American International University-Bangladesh (AIUB), interested in full-stack development, software engineering and applied machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical, user-friendly applications and solving real-world problems through software.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, C++, C#, PHP, SQL |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | NestJS, Node.js, PHP |
+| Databases | PostgreSQL, MySQL, SQL Server |
+| Developer Tools | Git, GitHub, VS Code, Postman |
+
+## Research Interests
+
+- Machine Learning
+- Empirical Software Engineering
+- Software Analytics
+
+## Currently
+
+- Strengthening my full-stack development skills
+- Seeking software development internships and entry-level opportunities
+- Open to research collaborations and meaningful technical projects
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/md-jisan-ahmmed-jim-30134b278/)
+
+---
+
+*Always learning, building and improving.*
