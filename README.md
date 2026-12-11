@@ -6,4 +6,8 @@ Final-semester CSE student at AIUB, learning to build full-stack web apps that a
 
 🎯 **Looking for** software development internships and entry-level roles.
 
+🌐 Portfolio: jisan-ahmmed-jim.vercel.app
+
 🤝 **Let's connect** on [LinkedIn](https://www.linkedin.com/in/md-jisan-ahmmed-jim-30134b278/).
+
+
