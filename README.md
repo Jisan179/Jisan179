@@ -2,8 +2,6 @@
 
 Final-semester CSE student at AIUB, learning to build full-stack web apps that are simple and useful. I also do undergraduate research in machine learning and software engineering.
 
-🛠️ **I work with** TypeScript, React, Next.js, NestJS, PostgreSQL and PHP/MySQL, plus Python, C++ and C#.
-
 🎯 **Looking for** software development internships and entry-level roles.
 
 🌐 Portfolio: https://jisan-ahmmed-jim.vercel.app/
@@ -19,15 +17,6 @@ Final-semester CSE student at AIUB, learning to build full-stack web apps that a
 </p>
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="95%" src="https://github-stats-extended.vercel.app/api?username=Jisan179&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=8957E5&title_color=BC8CFF&icon_color=8957E5&text_color=C9D1D9" alt="GitHub Stats" />
-</p>
-
----
-
 ## 🔥 Coding Consistency
 
 <p align="center">
